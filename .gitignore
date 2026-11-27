@@ -28,6 +28,7 @@ pnpm-debug.log*
 !.config/libreoffice
 !.config/libreoffice/**
 .config/libreoffice/**/crash
+.config/libreoffice/**/temp
 .config/libreoffice/**/lu*.tmp
 .config/libreoffice/**/.lock
 .local
