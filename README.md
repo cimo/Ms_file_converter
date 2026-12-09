@@ -11,6 +11,12 @@ Just add it to the "/certificate/custom/" folder and change the env variable bef
 - WSLg for WSL2 (Run linux GUI app directly in windows) with full nvidia GPU host support.
 - Libre office
 
+## Trust proxy
+For forward the ip of the user, when this microservice is called from a proxy or from another service, add the ip of the machine that connects directly to the microservice to "MS_FC_TRUST_PROXY" in "env/local.env":
+```
+MS_FC_TRUST_PROXY='loopback,x.x.x.x'
+```
+
 ## Installation
 1. For build and up write on host terminal:
 ```
